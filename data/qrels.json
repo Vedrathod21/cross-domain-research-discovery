@@ -1,0 +1,210 @@
+[
+ {
+  "q": "reinforcement learning resource allocation business process cycle time",
+  "relevant": [
+   "P01",
+   "P02"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "offline reinforcement learning from pre-collected logs",
+  "relevant": [
+   "P03",
+   "P11"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "SAP warehouse logistics orchestration",
+  "relevant": [
+   "P04"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "carbon footprint of business processes",
+  "relevant": [
+   "P05",
+   "P07",
+   "P08",
+   "P09"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "carbon intensity forecast to shift execution in time",
+  "relevant": [
+   "P08",
+   "P10"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "multi-agent reinforcement learning cooling and battery control",
+  "relevant": [
+   "P10",
+   "P12",
+   "P13"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "life cycle assessment for process re-design",
+  "relevant": [
+   "P09"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "business process simulation reduces energy consumption",
+  "relevant": [
+   "P07",
+   "P09"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "renewable energy aware job scheduling",
+  "relevant": [
+   "P11",
+   "P14"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "GPU training jobs across geo-distributed sites",
+  "relevant": [
+   "P16"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "Pareto front multi-objective carbon and service quality",
+  "relevant": [
+   "P17",
+   "P10"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "PPO versus A2C carbon footprint",
+  "relevant": [
+   "P13"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "infinite horizon without discounting",
+  "relevant": [
+   "P15"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "data augmentation of Q-values for process prescriptions",
+  "relevant": [
+   "P03"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "energy-aware optimisation auction mechanism",
+  "relevant": [
+   "P06"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "hand-engineered reward signals in dynamic processes",
+  "relevant": [
+   "P01",
+   "P03"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "learning improves on heuristic scheduling policies",
+  "relevant": [
+   "P11"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "benchmark environments for sustainable control",
+  "relevant": [
+   "P12",
+   "P13"
+  ],
+  "qtype": "lexical"
+ },
+ {
+  "q": "making enterprise workflows greener by learning when to run tasks",
+  "relevant": [
+   "P08",
+   "P05",
+   "P10"
+  ],
+  "qtype": "paraphrase"
+ },
+ {
+  "q": "trained agents that decide how staff and machines are assigned to tasks",
+  "relevant": [
+   "P01",
+   "P02"
+  ],
+  "qtype": "paraphrase"
+ },
+ {
+  "q": "moving compute to hours when the grid is cleaner",
+  "relevant": [
+   "P10",
+   "P08",
+   "P11"
+  ],
+  "qtype": "paraphrase"
+ },
+ {
+  "q": "learning a policy without touching the live system",
+  "relevant": [
+   "P03",
+   "P11"
+  ],
+  "qtype": "paraphrase"
+ },
+ {
+  "q": "measuring ecological damage of how a company operates",
+  "relevant": [
+   "P09",
+   "P05",
+   "P07"
+  ],
+  "qtype": "paraphrase"
+ },
+ {
+  "q": "agents cooperating to run server farms sustainably",
+  "relevant": [
+   "P10",
+   "P12",
+   "P13",
+   "P16"
+  ],
+  "qtype": "paraphrase"
+ },
+ {
+  "q": "which neural controller emits least in the comparison",
+  "relevant": [
+   "P13"
+  ],
+  "qtype": "paraphrase"
+ },
+ {
+  "q": "trade-off between footprint and responsiveness for compute jobs",
+  "relevant": [
+   "P17",
+   "P10",
+   "P16"
+  ],
+  "qtype": "paraphrase"
+ }
+]

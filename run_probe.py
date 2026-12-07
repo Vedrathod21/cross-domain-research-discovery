@@ -1,0 +1,22 @@
+import json
+from cdre.engine import *
+papers, chunks = load_corpus("data/corpus.json")
+chunk_c, paper_c = extract_concepts(chunks)
+G, co = build_graph(papers, paper_c)
+concepts, doms, M = concept_domain_matrix(papers, paper_c)
+print("nodes",G.number_of_nodes(),"edges",G.number_of_edges())
+print("BRIDGES", json.dumps(bridges(concepts,doms,M),indent=0)[:900])
+R = Retriever(chunks)
+qrels=json.load(open("data/qrels.json"))
+for m,v in evaluate_retrieval(R,qrels).items(): print(m,{k:round(x,3) if isinstance(x,float) else x for k,x in v.items()})
+numeric = extract_numeric_claims(chunks)
+print([ (n['pid'],n['value_pct'],n['kind']) for n in numeric])
+t,s = detect_tensions(chunk_c,chunks,numeric)
+print(len(t),"tensions"); 
+for x in t[:8]: print(x['type'],x['concept'],x['a'],x['b'])
+names,sim = context_vectors(chunk_c,chunks)
+cands = gap_candidates(concepts,doms,M,co,paper_c,names,sim)
+print(len(cands),"gap candidates")
+H = make_hypotheses(cands,co,M,concepts,doms,paper_c,chunks,chunk_c,papers)
+print(len(H),"hypotheses")
+for h in H[:15]: print(round(h['score'],3),h['a'],'|',h['b'],h['type'],{k:round(v,2) for k,v in h['components'].items()})
